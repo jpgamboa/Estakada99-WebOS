@@ -2,6 +2,11 @@
 
 An LG WebOS TV app that streams the Estakada 99 live broadcast directly on your TV.
 
+### Other platforms
+
+- **Android TV** — [Estakada99-TV](https://github.com/jpgamboa/Estakada99-TV)
+- **Samsung (Tizen)** — [Estakada99-Tizen](https://github.com/jpgamboa/Estakada99-Tizen)
+
 ## Features
 
 - Live stream playback via HLS
