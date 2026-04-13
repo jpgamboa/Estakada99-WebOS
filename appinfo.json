@@ -1,0 +1,13 @@
+{
+    "id": "com.estakada99.tv",
+    "version": "1.0.0",
+    "vendor": "Estakada 99",
+    "type": "web",
+    "main": "index.html",
+    "title": "Estakada 99",
+    "icon": "icon.png",
+    "largeIcon": "icon.png",
+    "bgColor": "#7ec8e3",
+    "resolution": "1920x1080",
+    "disableBackHistoryAPI": true
+}
